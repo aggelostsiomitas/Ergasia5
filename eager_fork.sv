@@ -77,7 +77,7 @@ end
 always_ff @(posedge clk) begin
     if(rst) begin
         state_q<=S0;
-        data_q<='0;
+        data_q<=8'b00000000;
     end else begin
         state_q<=state_d;
         data_q<=data_d;
