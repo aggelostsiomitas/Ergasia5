@@ -30,6 +30,7 @@ always_comb begin
     in_ready=1'b0;
 
     case (state_q)
+        // καμία έξοδος δεν έχει παάρει στοιχεία
         S0: begin
             out0_valid=in_valid;
             out1_valid=in_valid;
@@ -47,7 +48,7 @@ always_comb begin
                 end
                 end
             end
-
+        //Μόνο η έξοδος 0 έχει παάρει στοιχείο
         S1:begin
             out0_valid=1'b0;
             out1_valid=1'b1;
@@ -58,7 +59,7 @@ always_comb begin
                 state_d=S0;
             end
         end
-
+         //Μόνο η έξοδος 1 έχει παάρει στοιχείο
         S2: begin
             out0_valid=1'b1;
             out1_valid=1'b0;
