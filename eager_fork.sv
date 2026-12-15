@@ -17,8 +17,8 @@ state_t state_q,state_d;
 logic [7:0] data_q,data_d;
 
 logic cond1,cond2;
-assign cond1=out0_valid&&out0_ready;    //πρωτη συναθηκη
-assign cond2=out1_valid&&out1_ready;    //δευτερη συναθηκη
+assign cond1=out0_valid&&out0_ready;    //πρωτη συνθηκη
+assign cond2=out1_valid&&out1_ready;    //δευτερη συνθηκη
 
 always_comb begin 
     state_d=state_q;    
